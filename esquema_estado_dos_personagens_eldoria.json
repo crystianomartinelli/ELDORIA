@@ -1,0 +1,155 @@
+{
+  "meta": {
+    "projeto": "ELDORIA 2.0",
+    "versao_esquema": "2.3-consolidada",
+    "capitulo_referencia": "Inicializacao_Oficial",
+    "ranks_validos": [
+      "Básico",
+      "Inicial",
+      "Intermediário",
+      "Avançado"
+    ],
+    "nota": "Fonte unica do estado mecanico atual. Nao armazenar historico de snapshots. Atributos pertencem a cada progressao de classe. Os Ranks validos sao Básico, Inicial, Intermediário e Avançado; cada classe utiliza sua progressao propria do nivel 0 ao 60. Modificadores temporarios de combate incidem somente em ataque ou defesa; controle de movimento e atordoamento sao narrativos. Os exemplos de classe, Rank e atributos estao alinhados as progressões oficiais correspondentes."
+  },
+  "personagens": [
+    {
+      "id": "pers_001",
+      "nome": "Modelo Protagonista (Substituir ao iniciar)",
+      "protagonista": true,
+      "relevancia_narrativa": "alta",
+      "situacao": "ativo",
+      "localizacao_atual": "Desconhecida",
+      "raca": {
+        "id": "raca_hume",
+        "nome": "Hume"
+      },
+      "recursos_atuais": {
+        "pv_atual": 100,
+        "mana_atual": 50
+      },
+      "contador_esquiva_agi": 0,
+      "classes": [
+        {
+          "classe_id": "cls_combatente",
+          "nome": "Combatente",
+          "rank": "Inicial",
+          "nivel": 0,
+          "ativa": true,
+          "atributos": {
+            "FOR": 15,
+            "AGI": 10,
+            "INT": 0,
+            "VIT": 0
+          },
+          "evolucao_escolhida": null
+        }
+      ],
+      "classes_anteriores": [],
+      "habilidades_aprendidas": [
+        {
+          "habilidade_id": "hab_exemplo_01",
+          "nome": "Exemplo de Habilidade (Remover ao iniciar)",
+          "tipo": "ativa",
+          "classe_origem_id": "cls_combatente"
+        }
+      ],
+      "efeitos_temporarios": [
+        {
+          "efeito_id": "ef_exemplo_01",
+          "nome": "Exemplo de Buff (Remover ao iniciar)",
+          "tipo": "buff",
+          "alvo_modificador": "ataque",
+          "valor": 2,
+          "duracao_restante": "pendente_definicao"
+        }
+      ],
+      "inventario": [
+        {
+          "item_id": "item_espada_ferro_01",
+          "nome": "Espada Curta de Ferro",
+          "categoria": "arma",
+          "estado": "integro",
+          "quantidade": 1,
+          "propriedades": "Lamina padrao de ferro."
+        },
+        {
+          "item_id": "item_roupa_viajante_01",
+          "nome": "Conjunto de Roupas de Viajante",
+          "categoria": "conjunto_roupas",
+          "estado": "integro",
+          "quantidade": 1,
+          "propriedades": "Traje completo resistente para viagem."
+        }
+      ],
+      "equipamentos_atuais": {
+        "arma": "item_espada_ferro_01",
+        "escudo": null,
+        "conjunto_roupas": "item_roupa_viajante_01",
+        "conjunto_armadura": null
+      },
+      "vinculos": [
+        {
+          "alvo_id": "pers_002",
+          "alvo_nome": "Modelo NPC Importante",
+          "tipo_relacao": "aliado",
+          "direcional": true
+        }
+      ],
+      "organizacoes": [
+        {
+          "org_id": "org_001",
+          "nome": "Nome da Organizacao",
+          "papel": "Membro"
+        }
+      ],
+      "conhecimentos": [
+        {
+          "conhecimento_id": "conh_001",
+          "titulo": "Segredo ou Lore Conhecido",
+          "estado": "conhecido",
+          "revelacao_narrativa": "parcial"
+        }
+      ]
+    },
+    {
+      "id": "pers_002",
+      "nome": "Modelo NPC Importante (Substituir ao iniciar)",
+      "protagonista": false,
+      "relevancia_narrativa": "media",
+      "situacao": "ativo",
+      "localizacao_atual": "Desconhecida",
+      "raca": {
+        "id": "raca_anao",
+        "nome": "Anao"
+      },
+      "recursos_atuais": {
+        "pv_atual": 100,
+        "mana_atual": 0
+      },
+      "contador_esquiva_agi": 0,
+      "classes": [
+        {
+          "classe_id": "cls_ferreiro",
+          "nome": "Ferreiro",
+          "rank": "Básico",
+          "nivel": 10,
+          "ativa": true,
+          "atributos": {
+            "FOR": 10,
+            "AGI": 0,
+            "INT": 5,
+            "VIT": 0
+          },
+          "evolucao_escolhida": null
+        }
+      ],
+      "classes_anteriores": [],
+      "habilidades_aprendidas": [],
+      "efeitos_temporarios": [],
+      "equipamento_combate_resumido": "Martelo de Forja e Avental de Couro Grosso",
+      "vinculos": [],
+      "organizacoes": [],
+      "conhecimentos": []
+    }
+  ]
+}
